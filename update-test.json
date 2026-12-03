@@ -1,0 +1,10 @@
+{
+  "versionName": "1.2.3-test",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/ctr-alt/loopz-website/releases/download/internal-v1.2.3-test-vc7/LOOPZ-1.2.3-test-vc7-release-signed.apk",
+  "sha256": "e9dbf3819c8ee5272aafe04ecb1872a1456c5cbc737903999f635960604c7d59",
+  "fileSize": 9362325,
+  "releaseNotes": "Internal on-device update test: version 7 target build.",
+  "minimumSupportedVersionCode": 1,
+  "mandatory": false
+}
