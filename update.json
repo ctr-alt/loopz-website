@@ -1,0 +1,10 @@
+{
+  "versionName": "1.3.0",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/ctr-alt/loopz-website/releases/download/v1.3.0/LOOPZ-1.3.0.apk",
+  "sha256": "ac8ebc65f043b48542f13f7dd345f490a5993855fc170a9aed3e53b94f894c4d",
+  "fileSize": 9382401,
+  "releaseNotes": "LOOPZ 1.3.0: Instagram and X downloads are supported. Facebook is temporarily unavailable in this release while reliability improvements are in progress.",
+  "minimumSupportedVersionCode": 1,
+  "mandatory": false
+}
