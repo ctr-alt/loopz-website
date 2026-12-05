@@ -55,7 +55,7 @@
       btn.href = cfg.apkUrl;
       btn.removeAttribute("aria-disabled");
       btn.classList.remove("is-disabled");
-      const readyNote = `Official APK ${displayValue(cfg.version, "1.1.0")} (${displayValue(cfg.apkFileSize, "8.8 MB")}) is ready to download.`;
+      const readyNote = `Official APK ${displayValue(cfg.version, "1.3.0")} (${displayValue(cfg.apkFileSize, "8.95 MB")}) is ready to download.`;
       btn.addEventListener("click", () => setNote("Download starting from the verified GitHub Releases source.", true));
       setNote(readyNote, true);
     } else {
