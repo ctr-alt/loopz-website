@@ -51,26 +51,27 @@
           <div><span>App:</span> <strong>LOOPZ (Android)</strong></div>
           <div><span>Package:</span> <strong>com.reeldownloader</strong></div>
           <div><span>Effective date:</span> <strong>December 17, 2026</strong></div>
-          <div><span>Last updated:</span> <strong>December 17, 2026</strong></div>
+          <div><span>Last updated:</span> <strong>December 23, 2026</strong></div>
         </div>
 
         <div class="notice-box">
-          <p><strong>Summary:</strong> LOOPZ stores most app data locally on your device. When you use download, update, or advertising-related features, the app may connect to third-party services. LOOPZ does not require a user account and, based on the current app source reviewed for this policy, does not operate its own backend for user accounts or media downloads.</p>
+          <p><strong>Summary:</strong> LOOPZ stores most app data locally on your device. When you use download, update, analytics, advertising, or website community features, the app or website may connect to third-party services or LOOPZ-operated services. LOOPZ does not require a user account for normal app use. The app can collect anonymous usage/install statistics (when enabled/configured) and the website can accept community reviews for moderation and public display.</p>
         </div>
 
         <h2>1. Who this policy applies to</h2>
-        <p>This policy applies to the LOOPZ Android app and the official LOOPZ website privacy page at <a href="https://loopz-website-3rf.pages.dev/privacy-policy">https://loopz-website-3rf.pages.dev/privacy-policy</a>. It does not apply to third-party websites, platforms, app stores, advertising partners, or media hosts that you access through the app. Those services have their own terms and privacy policies.</p>
+        <p>This policy applies to the LOOPZ Android app and the official LOOPZ website at <a href="https://loopz-website-3rf.pages.dev/">https://loopz-website-3rf.pages.dev/</a>, including the privacy page and community reviews section. It does not apply to third-party websites, platforms, app stores, advertising partners, or media hosts that you access through the app or website. Those services have their own terms and privacy policies.</p>
 
         <h2>2. Information LOOPZ processes locally on your device</h2>
         <p>LOOPZ stores and processes certain information locally on your device to provide app functionality. Depending on how you use the app, this may include:</p>
         <ul>
-          <li><strong>App settings and preferences.</strong> For example, floating capture, clipboard auto-detect, Wi‑Fi-only downloads, reduce motion, ads setting, library/feed preferences, and media access choices.</li>
+          <li><strong>App settings and preferences.</strong> For example, floating capture, clipboard auto-detect, Wi‑Fi-only downloads, reduce motion, ads setting, analytics setting, library/feed preferences, and media access choices.</li>
           <li><strong>Download history and metadata.</strong> For example, file name, local file path or content URI, original link you submitted, shortcode/reference, timestamp, media category/type, MIME type, favorite status, folder/collection information, and related metadata used to display your library.</li>
           <li><strong>Downloaded media files.</strong> Media you choose to download is saved to device storage through Android/system storage flows (for example, public Movies/Pictures folders used by the app, such as LOOPZ-branded media folders).</li>
           <li><strong>Media Studio and editing data.</strong> Project/draft information, thumbnails, previews, and temporary files created during editing, export, or media processing.</li>
           <li><strong>Local cache and technical data.</strong> Temporary files, thumbnails, playback positions, and other local data needed for app performance and features.</li>
+          <li><strong>Anonymous analytics queue.</strong> If analytics is enabled, LOOPZ may store a local queue of anonymous usage events until they can be synced. The queue is bounded to limit storage use.</li>
         </ul>
-        <p>This information is generally stored on your device. It may be involved in network requests only when you use features that connect to third-party services (for example, downloading content from a source you provide, checking for updates, or loading ads where enabled).</p>
+        <p>This information is generally stored on your device. It may be involved in network requests only when you use features that connect to third-party services or LOOPZ-operated services (for example, downloading content from a source you provide, checking for updates, loading ads where enabled, or sending anonymous analytics events when configured).</p>
 
         <h2>3. Information you provide or choose to process</h2>
         <p>When you use LOOPZ, you may provide or select:</p>
@@ -78,12 +79,13 @@
           <li><strong>Links/URLs you paste, share, or open.</strong> If you use a download feature, LOOPZ processes the link you provide to identify the requested media and attempt extraction/download.</li>
           <li><strong>Media you select from your device.</strong> If you grant media access or use the system picker, LOOPZ accesses the media you allow it to access for viewing, organizing, or editing features.</li>
           <li><strong>Clipboard content (optional feature).</strong> If clipboard auto-detect is enabled, LOOPZ may read clipboard text to detect supported links you choose to handle. The current app source reviewed for this policy does not indicate that LOOPZ stores general clipboard contents as a persistent clipboard log.</li>
+          <li><strong>Community review submissions on the website.</strong> If you submit a review, you may provide a display name, star rating, review text, and an optional category. Do not include personal information, private contact details, or sensitive data in your review. You may also submit a review report (reason/details) for moderation.</li>
         </ul>
 
         <h2>4. Permissions and device access</h2>
         <p>LOOPZ requests Android permissions only as needed for features you use. Depending on your Android version and app usage, these may include:</p>
         <ul>
-          <li><strong>Internet and network access</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) to download requested media, check for updates, and load advertising/consent services where applicable.</li>
+          <li><strong>Internet and network access</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) to download requested media, check for updates, send anonymous analytics when enabled/configured, and load advertising/consent services where applicable.</li>
           <li><strong>Media/storage access</strong> (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>, and legacy <code>READ_EXTERNAL_STORAGE</code>/<code>WRITE_EXTERNAL_STORAGE</code> on older Android versions) to access, save, and manage media files.</li>
           <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) to show download/progress or related system notifications where supported.</li>
           <li><strong>Display over other apps / overlay</strong> (<code>SYSTEM_ALERT_WINDOW</code>) for the optional floating capture/download bubble feature.</li>
@@ -97,16 +99,40 @@
         <ul>
           <li><strong>Media extraction and downloads.</strong> When you submit a link, LOOPZ may contact the source platform or service you requested (for example, platforms handled by the app such as Instagram, X/Twitter, YouTube, Facebook, Reddit, TikTok, Pinterest, Dailymotion, Vimeo, or direct media links) and related media/CDN hosts to locate and download the requested content. These requests may include the URL you provided, technical request headers, and information normally transmitted in internet communications, such as your IP address, device/network information, and request metadata visible to the destination service.</li>
           <li><strong>App update checks.</strong> LOOPZ may check an official update manifest hosted on LOOPZ's official website host (<code>loopz-website-3rf.pages.dev</code>) and may use official trusted download hosts (such as the official website or official GitHub release assets) for update packages. Update downloads/installs are user-initiated or user-confirmed.</li>
+          <li><strong>Anonymous analytics (when enabled/configured).</strong> LOOPZ may send anonymous app usage/install/download events to a LOOPZ-operated statistics endpoint (Cloudflare Worker) configured for the app build. This is used for owner-only growth and reliability statistics.</li>
           <li><strong>Advertising and consent services (Google).</strong> If ads are enabled and allowed by consent/configuration, LOOPZ uses Google Mobile Ads SDK (AdMob) and Google User Messaging Platform (UMP).</li>
+          <li><strong>Website community reviews and anti-abuse services.</strong> The official website may send review submissions, review reports, and download-link tracking events to a LOOPZ-operated Cloudflare Worker/D1 backend. If enabled, Cloudflare Turnstile may be used to protect review submissions from abuse.</li>
         </ul>
         <p>LOOPZ does not control third-party services. Their handling of data is governed by their own policies and terms.</p>
 
-        <h2>6. Advertising, consent, and Google services</h2>
+        <h2>6. Anonymous app analytics and installation tracking</h2>
+        <p>LOOPZ includes anonymous, privacy-conscious analytics to help the owner understand app growth and reliability. This is separate from normal media downloads.</p>
+        <ul>
+          <li><strong>Anonymous installation ID.</strong> On first run, the app generates a random installation identifier (UUID) on the device. It is not your name, email, phone number, Android ID, or advertising ID. It is used to count installations/active usage and reduce duplicate event counting.</li>
+          <li><strong>Events collected (when enabled/configured).</strong> The app may record events such as first open, session start, app open, heartbeat (for online-user estimation), download started, download completed, download failed, and download cancelled.</li>
+          <li><strong>Event data.</strong> Events may include app version, version code, platform, session identifier, timestamp, and download result metadata such as supported platform category (for example Instagram/X), format category (video/audio/image), and a generic error code. Country-level distribution may be derived at the server edge (for example, Cloudflare country code) when available.</li>
+          <li><strong>What is not collected for analytics.</strong> LOOPZ does not send downloaded media URLs, media files, clipboard contents, your library contents, contact list, precise location, names, phone numbers, or email addresses as part of these analytics events.</li>
+          <li><strong>Control.</strong> You can disable anonymous analytics in the app settings (where available). If analytics is disabled, LOOPZ should not send these events to the LOOPZ stats backend.</li>
+          <li><strong>Firebase Analytics.</strong> The app build may include Firebase Analytics SDK support. When Firebase is configured and analytics is enabled, Firebase may process app usage/measurement data according to Google’s policies and your device/consent context.</li>
+        </ul>
+
+        <h2>7. Website community reviews and download tracking</h2>
+        <p>The official LOOPZ website includes a Community Reviews section.</p>
+        <ul>
+          <li><strong>What you submit.</strong> If you submit a review, you provide a display name, star rating (1-5), review text, and a category. No public account is required.</li>
+          <li><strong>Public display.</strong> If your review is approved by the owner/moderator, your display name, rating, review text, category, and publication date may be shown publicly on the website. Pending, rejected, or removed reviews are not shown publicly.</li>
+          <li><strong>Moderation.</strong> Reviews are stored as pending by default and are reviewed before publication. The owner may approve, reject, remove, or review reported submissions.</li>
+          <li><strong>Abuse prevention.</strong> To protect the service, the website/backend may use rate limiting, duplicate-submission checks, validation, and Cloudflare Turnstile (when configured). For abuse prevention, the backend may process IP address and user-agent information and store hashed values (not raw IP addresses) in review/security records.</li>
+          <li><strong>Website download tracking.</strong> The website may record anonymous download-link click/request events (for example, official APK button clicks or tracked redirect requests) to measure website download interest. These counts are separate from GitHub release counts and separate from confirmed app installations.</li>
+          <li><strong>Do not submit personal data.</strong> Please do not include phone numbers, email addresses, home addresses, passwords, or other personal/sensitive information in public reviews.</li>
+        </ul>
+
+        <h2>8. Advertising, consent, and Google services</h2>
         <p>LOOPZ includes Google Mobile Ads SDK (AdMob) and Google User Messaging Platform (UMP) in the current app source.</p>
         <ul>
           <li><strong>Ads in the app.</strong> The app code includes banner and native ad placements (for example, in supported feed/home areas) and does not include interstitial or rewarded ads in the reviewed source.</li>
           <li><strong>Consent management (UMP).</strong> LOOPZ requests consent information through Google's UMP before loading ads where required. If consent is not obtained or ads cannot be requested, ad loading is blocked/fails safely.</li>
-          <li><strong>Ad configuration.</strong> In the source reviewed for this policy, official Google test ad identifiers are configured by default and production ad IDs are empty. Real production ads are intended to be enabled only with valid production configuration and non-debug release builds.</li>
+          <li><strong>Ad configuration.</strong> Real production ads are intended to be enabled only with valid production configuration and approved release settings. The project may keep ads disabled until Google AdMob approval and production setup are complete.</li>
           <li><strong>Data Google may process.</strong> Depending on your device, settings, region, consent choices, and Google's SDK behavior, Google and its partners may collect or process information such as IP address, device or app information, diagnostics, interaction data, approximate location derived from IP, and identifiers including the Android Advertising ID. This processing is performed by Google/its partners under their own policies.</li>
           <li><strong>Your choices.</strong> You can use LOOPZ's in-app ads setting (where available) and, when required, Google's privacy options/consent form presented by UMP. You can also review your Android device ad/privacy settings.</li>
         </ul>
@@ -117,44 +143,45 @@
           <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob and Google data</a></li>
         </ul>
 
-        <h2>7. Analytics and crash reporting</h2>
-        <p>Based on the current app source and build dependencies reviewed for this policy, LOOPZ does not include a separate Firebase Analytics SDK or a separate third-party crash reporting SDK. However, advertising/Google SDKs integrated for ads and consent may process technical or measurement data as described by Google and applicable consent choices.</p>
-
-        <h2>8. Data sharing</h2>
+        <h2>9. Data sharing</h2>
         <p>LOOPZ does not sell your personal information. LOOPZ may share or transmit data only in these limited contexts:</p>
         <ul>
           <li><strong>To third-party services you direct the app to use</strong>, such as source platforms/media hosts when you request a download, or official update hosts when checking/downloading an update.</li>
-          <li><strong>To Google/advertising partners</strong> through AdMob/UMP SDKs when ads/consent features are active, subject to your settings, consent, and applicable law.</li>
-          <li><strong>When required by law</strong>, if applicable to a party that holds the relevant data. LOOPZ itself does not maintain a user-account backend for download history.</li>
+          <li><strong>To LOOPZ-operated services</strong> (Cloudflare Worker/D1) for anonymous app analytics, website review submission/moderation, and website download tracking, when those features are used/configured.</li>
+          <li><strong>To Google/advertising/measurement partners</strong> through AdMob/UMP/Firebase SDKs when those features are active/configured, subject to your settings, consent, and applicable law.</li>
+          <li><strong>Publicly on the website</strong> when you submit a community review and it is approved: your display name, rating, review text, category, and publication date may be displayed publicly.</li>
+          <li><strong>When required by law</strong>, if applicable to a party that holds the relevant data.</li>
         </ul>
 
-        <h2>9. Data retention and deletion</h2>
-        <p>Because LOOPZ primarily stores data locally on your device, retention is mainly controlled by your device and your actions:</p>
+        <h2>10. Data retention and deletion</h2>
+        <p>Retention depends on the type of data:</p>
         <ul>
           <li><strong>Downloaded files</strong> remain in your device storage until you delete them, remove them from the app/library, or remove them through your device/file manager (subject to Android behavior).</li>
           <li><strong>Download history, settings, drafts, and local cache</strong> remain in app storage until you delete them in-app (where supported), clear app data, or uninstall the app.</li>
-          <li><strong>Uninstalling the app</strong> may remove app-private data. Files saved to public/shared device storage (such as downloaded videos/images) may remain on your device unless you delete them.</li>
-          <li><strong>Third-party retention</strong> (for example, Google, source platforms, or media hosts) is controlled by those third parties and their policies.</li>
+          <li><strong>Anonymous analytics queue (device).</strong> Pending analytics events are stored locally until synced or removed by queue limits. You can disable analytics in app settings.</li>
+          <li><strong>Anonymous analytics records (server).</strong> LOOPZ backend records may include anonymous install records, daily aggregates, and deduped event records. Raw event records should be retained only as long as needed for aggregation, troubleshooting, and security (recommended: 90 days for raw events, longer for aggregated statistics), unless a different retention period is required.</li>
+          <li><strong>Community reviews.</strong> Review submissions may be retained for moderation, audit, and abuse prevention. Approved reviews may remain publicly visible until removed by the owner or replaced by an updated moderation decision. Rejected/removed reviews may be retained privately for moderation history and abuse prevention for a limited period.</li>
+          <li><strong>Third-party retention</strong> (for example, Google, Cloudflare, source platforms, or media hosts) is controlled by those third parties and their policies.</li>
         </ul>
-        <p>You can request deletion of locally stored app data by using in-app delete/clear options where available, clearing LOOPZ app storage in Android settings, and/or deleting downloaded files from your device.</p>
+        <p>You can request deletion of locally stored app data by using in-app delete/clear options where available, clearing LOOPZ app storage in Android settings, and/or deleting downloaded files from your device. For public review removal requests, use the official project contact channel listed on the website; include enough detail to identify the review.</p>
 
-        <h2>10. Data security</h2>
-        <p>We take reasonable steps to design LOOPZ in a privacy-conscious way, including local-first storage for most app data, use of Android system permission flows, and HTTPS/trusted-host checks for update manifest and APK download handling in the reviewed source. However, no method of storage, transmission, or processing is completely secure, and we cannot guarantee absolute security.</p>
+        <h2>11. Data security</h2>
+        <p>We take reasonable steps to design LOOPZ in a privacy-conscious way, including local-first storage for most app data, use of Android system permission flows, HTTPS/trusted-host checks for update handling, server-side validation/rate limiting for analytics and reviews, moderation before public review publication, and avoiding storage of owner secrets in the public website code. However, no method of storage, transmission, or processing is completely secure, and we cannot guarantee absolute security.</p>
 
-        <h2>11. Children's privacy</h2>
-        <p>LOOPZ is not directed to children under 13, and we do not knowingly collect personal information from children through a LOOPZ-operated account system. LOOPZ does not provide user accounts. If you believe a child has provided personal information through a third-party service used by the app, you should contact that third-party service. Parents or guardians should supervise device/app use and Android permission/ad settings as appropriate.</p>
+        <h2>12. Children's privacy</h2>
+        <p>LOOPZ is not directed to children under 13, and we do not knowingly collect personal information from children through a LOOPZ-operated account system. LOOPZ does not provide user accounts. If you believe a child has provided personal information through a third-party service used by the app or in a public website review, contact the relevant third-party service and/or the official LOOPZ project channel so the review can be reviewed for removal. Parents or guardians should supervise device/app use and Android permission/ad settings as appropriate.</p>
 
-        <h2>12. International users and privacy rights</h2>
+        <h2>13. International users and privacy rights</h2>
         <p>LOOPZ may be used in different countries. Depending on where you live, you may have privacy rights under applicable laws (for example, rights to access, correct, delete, object to, restrict, or receive information about certain personal data processing, or to withdraw consent where processing is based on consent).</p>
-        <p>Because LOOPZ primarily stores data locally on your device and does not operate a user-account backend, many requests can be handled directly by you on your device (for example, deleting downloads, clearing app data, changing permissions, or managing ad consent/settings). For data processed by third parties (such as Google, source platforms, or media hosts), you may need to contact those third parties or use their available controls.</p>
+        <p>Because LOOPZ primarily stores data locally on your device and does not operate a user-account backend, many requests can be handled directly by you on your device (for example, deleting downloads, clearing app data, changing permissions, disabling analytics, or managing ad consent/settings). For data processed by third parties (such as Google, Cloudflare, source platforms, or media hosts), you may need to contact those third parties or use their available controls.</p>
 
-        <h2>13. Third-party links and content</h2>
+        <h2>14. Third-party links and content</h2>
         <p>LOOPZ may process links or content from third-party platforms that you choose to access. We are not responsible for the privacy practices, content, availability, or security of third-party services. You should review the relevant third-party policies before using them.</p>
 
-        <h2>14. Changes to this Privacy Policy</h2>
+        <h2>15. Changes to this Privacy Policy</h2>
         <p>We may update this Privacy Policy from time to time. When we do, we will post the updated version on this page and update the "Last updated" date. Material changes should be reviewed before continuing to rely on an outdated version of this policy.</p>
 
-        <h2>15. Contact</h2>
+        <h2>16. Contact</h2>
         <p>For privacy questions, you can use the official LOOPZ project website/repository channels listed on the official website. <strong>An official privacy/support email address and legal entity/contact address have not been published in the app source or website configuration reviewed for this policy.</strong></p>
         <div class="notice-box">
           <p><strong>Contact information notice:</strong> No verified official support email, company name, or postal address was available in the repository/website configuration at the time of this update. Do not treat placeholder values as official contact information. This section should be updated when verified contact details are available.</p>

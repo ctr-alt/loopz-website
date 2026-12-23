@@ -11,5 +11,10 @@ window.LOOPZ_CONFIG = {
   minAndroidVersion: "Android 7.0+",
   sha256: "271bcf0a46adeacb7e0b956fa1a1bff3486d3f4a76b579bff701a8b0ded403cc",
   supportEmail: "REPLACE_WITH_OFFICIAL_SUPPORT_EMAIL",
-  version: "1.4.0"
+  version: "1.4.0",
+  // LOOPZ stats/reviews backend (Cloudflare Worker base URL, no trailing slash).
+  // Example: "https://loopz-stats.<your-subdomain>.workers.dev"
+  statsApiBase: "REPLACE_WITH_LOOPZ_STATS_WORKER_URL",
+  // Cloudflare Turnstile site key (public). Leave placeholder to hide the widget.
+  turnstileSiteKey: "REPLACE_WITH_TURNSTILE_SITE_KEY"
 };

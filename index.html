@@ -33,6 +33,7 @@
       <nav class="nav" id="site-nav" data-nav aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="#features">Features</a>
+        <a href="#reviews">Reviews</a>
         <a href="download.html">Download</a>
         <a href="privacy-policy.html">Privacy</a>
         <a href="faq.html">FAQ</a>
@@ -204,6 +205,100 @@
       </div>
     </section>
 
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Community</p>
+          <h2>LOOPZ Community Reviews</h2>
+          <p class="lead">Your voice makes LOOPZ better. Share your experience, rate the app and help us build something even better.</p>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="reviews-summary card reveal" aria-live="polite">
+            <div class="reviews-score">
+              <div class="reviews-score-num" id="reviews-avg">—</div>
+              <div class="reviews-stars" id="reviews-avg-stars" aria-label="Average rating"></div>
+              <p class="muted" id="reviews-count">No published reviews yet.</p>
+            </div>
+            <div class="reviews-dist" id="reviews-dist">
+              <div class="dist-row"><span>5</span><div class="dist-bar"><i style="width:0%"></i></div><span class="dist-n">0</span></div>
+              <div class="dist-row"><span>4</span><div class="dist-bar"><i style="width:0%"></i></div><span class="dist-n">0</span></div>
+              <div class="dist-row"><span>3</span><div class="dist-bar"><i style="width:0%"></i></div><span class="dist-n">0</span></div>
+              <div class="dist-row"><span>2</span><div class="dist-bar"><i style="width:0%"></i></div><span class="dist-n">0</span></div>
+              <div class="dist-row"><span>1</span><div class="dist-bar"><i style="width:0%"></i></div><span class="dist-n">0</span></div>
+            </div>
+            <p class="muted small-note">Average rating is calculated from approved community reviews only.</p>
+          </div>
+
+          <div class="reviews-compose card reveal">
+            <h3>Share your review</h3>
+            <p class="muted" style="margin:.35rem 0 1rem;">Rate LOOPZ and tell us what worked well or what should improve.</p>
+            <form id="review-form" class="review-form" novalidate>
+              <div class="field">
+                <label for="review-name">Display name</label>
+                <input id="review-name" name="display_name" type="text" maxlength="40" autocomplete="nickname" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <span class="field-label">Rating</span>
+                <div class="star-picker" id="star-picker" role="radiogroup" aria-label="Rating from 1 to 5">
+                  <button type="button" data-star="1" aria-label="1 star">★</button>
+                  <button type="button" data-star="2" aria-label="2 stars">★</button>
+                  <button type="button" data-star="3" aria-label="3 stars">★</button>
+                  <button type="button" data-star="4" aria-label="4 stars">★</button>
+                  <button type="button" data-star="5" aria-label="5 stars">★</button>
+                </div>
+                <input type="hidden" id="review-rating" name="rating" value="">
+              </div>
+              <div class="field">
+                <label for="review-category">Category</label>
+                <select id="review-category" name="category">
+                  <option value="overall">Overall experience</option>
+                  <option value="download_performance">Download performance</option>
+                  <option value="design_usability">Design and usability</option>
+                  <option value="features">Features</option>
+                  <option value="bugs">Bugs and problems</option>
+                  <option value="suggestions">Suggestions</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="review-body">Your review</label>
+                <textarea id="review-body" name="body" rows="5" maxlength="800" placeholder="Tell us about your experience with LOOPZ..." required></textarea>
+                <div class="field-meta"><span id="review-body-count">0 / 800</span></div>
+              </div>
+              <div id="turnstile-container" class="turnstile-container"></div>
+              <p class="form-note">Submitted reviews may be published after moderation. Please don't include personal information. By submitting, you agree that your display name and review text may be shown publicly if approved.</p>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="review-submit-btn">Submit review</button>
+              </div>
+              <p id="review-form-status" class="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="reviews-list-wrap reveal">
+          <div class="reviews-list-head">
+            <h3>What people are saying</h3>
+            <div class="reviews-sort">
+              <label for="reviews-sort" class="sr-only">Sort reviews</label>
+              <select id="reviews-sort">
+                <option value="newest">Newest</option>
+                <option value="highest">Highest rated</option>
+                <option value="lowest">Lowest rated</option>
+              </select>
+            </div>
+          </div>
+          <div id="reviews-list" class="reviews-list" aria-live="polite">
+            <div class="reviews-empty card" id="reviews-empty">
+              <p>No approved reviews yet. Be the first to share your LOOPZ experience.</p>
+            </div>
+          </div>
+          <div class="reviews-more">
+            <button type="button" class="btn btn-secondary" id="reviews-load-more" style="display:none;">Load more</button>
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="cta-band">
       <div class="container">
         <div class="cta-box reveal">
