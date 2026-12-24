@@ -1,10 +1,10 @@
 {
-  "versionName": "1.4.0",
-  "versionCode": 14,
-  "apkUrl": "https://github.com/ctr-alt/loopz-website/releases/download/v1.4.0/LOOPZ-1.4.0.apk",
-  "sha256": "271bcf0a46adeacb7e0b956fa1a1bff3486d3f4a76b579bff701a8b0ded403cc",
-  "fileSize": 14102251,
-  "releaseNotes": "LOOPZ 1.4.0: faster unified startup with the full LOOPZ logo and wordmark shown immediately, and a cleaner ad-free public release while advertising approval is pending. Instagram and X downloads remain supported.",
+  "versionName": "1.5.0",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/ctr-alt/loopz-website/releases/download/v1.5.0/LOOPZ-1.5.0.apk",
+  "sha256": "b92bec186d31d2152c4c4926f2f070f2fd35c027367f2f0601277f5dc8088563",
+  "fileSize": 14102247,
+  "releaseNotes": "LOOPZ 1.5.0: production release prepared for the LOOPZ V2 rollout with existing anonymous in-app statistics instrumentation (activates when the owner-configured backend endpoint is set), community reviews on the official website, and the same ad-free Instagram/X download experience.",
   "minimumSupportedVersionCode": 1,
   "mandatory": false
 }

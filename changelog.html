@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Changelog — LOOPZ</title>
-  <meta name="description" content="LOOPZ release updates and changelog. Latest release: LOOPZ 1.4.0.">
+  <meta name="description" content="LOOPZ release updates and changelog. Latest release: LOOPZ 1.5.0.">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#06060a">
   <link rel="canonical" href="https://loopz-website-3rf.pages.dev/changelog">
   <meta property="og:title" content="Changelog — LOOPZ">
-  <meta property="og:description" content="LOOPZ release updates and changelog. Latest release: LOOPZ 1.4.0.">
+  <meta property="og:description" content="LOOPZ release updates and changelog. Latest release: LOOPZ 1.5.0.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/images/loopz-app-icon-512.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Changelog — LOOPZ">
-  <meta name="twitter:description" content="LOOPZ release updates and changelog. Latest release: LOOPZ 1.4.0.">
+  <meta name="twitter:description" content="LOOPZ release updates and changelog. Latest release: LOOPZ 1.5.0.">
   <meta name="twitter:image" content="assets/images/loopz-app-icon-512.png">
   <link rel="icon" href="assets/images/loopz-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -48,8 +48,24 @@
       <div class="container">
         <article class="release-card reveal">
           <div class="release-head">
-            <h2 class="release-version">LOOPZ 1.4.0</h2>
+            <h2 class="release-version">LOOPZ 1.5.0</h2>
             <span class="badge supported">Current release</span>
+          </div>
+          <ul class="release-list">
+            <li>Production release prepared for the LOOPZ V2 rollout with the existing anonymous in-app usage statistics instrumentation kept intact (owner-only backend sync activates when <code>LOOPZ_STATS_ENDPOINT</code> is configured for the build).</li>
+            <li>Official website includes the LOOPZ Community Reviews section and private owner dashboard; backend activation depends on Cloudflare Worker/D1 deployment and site configuration.</li>
+            <li>Ad-free public release: advertising remains disabled (<code>ADS_ENABLED=false</code>) while Google AdMob approval is pending.</li>
+            <li>Instagram and X downloads remain supported. Existing download management, Library, Feed, notifications, settings, and updater flow preserved.</li>
+          </ul>
+          <div class="callout info" style="margin-top:1.5rem;">
+            <strong>Platform status:</strong> Instagram and X are the currently supported download platforms in LOOPZ 1.5.0. Facebook remains temporarily unavailable until verified. YouTube, TikTok, and Media Studio remain coming soon/not enabled.
+          </div>
+        </article>
+
+        <article class="release-card reveal" style="margin-top:1.5rem;">
+          <div class="release-head">
+            <h2 class="release-version">LOOPZ 1.4.0</h2>
+            <span class="badge neutral">Previous release</span>
           </div>
           <ul class="release-list">
             <li>Professional unified startup: the LOOPZ logo and wordmark appear together immediately for a faster, cleaner launch.</li>
@@ -58,7 +74,7 @@
             <li>Existing download management, Library, Feed, notifications, settings, and updater flow preserved.</li>
           </ul>
           <div class="callout info" style="margin-top:1.5rem;">
-            <strong>Platform status:</strong> Instagram and X are the currently supported download platforms in LOOPZ 1.4.0. Facebook remains temporarily unavailable until verified. YouTube, TikTok, and Media Studio remain coming soon/not enabled.
+            <strong>Platform status:</strong> Instagram and X were the supported download platforms in LOOPZ 1.4.0. Facebook remained temporarily unavailable until verified. YouTube, TikTok, and Media Studio remained coming soon/not enabled.
           </div>
         </article>
 
