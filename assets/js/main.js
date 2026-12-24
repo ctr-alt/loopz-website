@@ -382,3 +382,132 @@
 
   // Initial load
   loadReviews(true);
+
+/* LOOPZ Share feature */
+(function () {
+  const SHARE_URL = 'https://loopz-website-3rf.pages.dev/';
+  const SHARE_TITLE = 'Discover LOOPZ';
+  const SHARE_TEXT = 'LOOPZ brings your media downloading experience together in one place. Discover supported platforms, download your favourite public media and enjoy a simple, convenient experience.\n\nDownload LOOPZ for Android:';
+
+  function ensureToast() {
+    let el = document.querySelector('.share-toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'share-toast';
+      el.setAttribute('role', 'status');
+      el.setAttribute('aria-live', 'polite');
+      document.body.appendChild(el);
+    }
+    return el;
+  }
+
+  let toastTimer;
+  function showToast(msg) {
+    const el = ensureToast();
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  async function copyLink() {
+    const text = SHARE_URL;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'absolute';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      showToast('Link copied successfully.');
+      return true;
+    } catch (e) {
+      showToast('Could not copy link. Please copy it manually.');
+      return false;
+    }
+  }
+
+  function ensureFallback() {
+    let wrap = document.querySelector('.share-fallback');
+    if (wrap) return wrap;
+    wrap = document.createElement('div');
+    wrap.className = 'share-fallback';
+    wrap.innerHTML = `
+      <div class="share-fallback-backdrop" data-share-close></div>
+      <div class="share-fallback-panel" role="dialog" aria-modal="true" aria-label="Share LOOPZ">
+        <button type="button" class="share-close" data-share-close aria-label="Close">&times;</button>
+        <h3>Share LOOPZ</h3>
+        <p>Copy the link or share it with your favorite app.</p>
+        <div class="share-url-row">
+          <input class="share-url-input" type="text" readonly value="${SHARE_URL}" aria-label="LOOPZ website link">
+          <button type="button" class="btn btn-primary" data-share-copy>Copy link</button>
+        </div>
+        <div class="share-fallback-actions">
+          <a class="btn btn-secondary" data-share-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="btn btn-secondary" data-share-telegram target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a class="btn btn-secondary" data-share-email>Email</a>
+        </div>
+      </div>`;
+    document.body.appendChild(wrap);
+    const msg = encodeURIComponent(SHARE_TEXT + '\n' + SHARE_URL);
+    const wa = wrap.querySelector('[data-share-whatsapp]');
+    wa.href = 'https://wa.me/?text=' + msg;
+    const tg = wrap.querySelector('[data-share-telegram]');
+    tg.href = 'https://t.me/share/url?url=' + encodeURIComponent(SHARE_URL) + '&text=' + encodeURIComponent(SHARE_TEXT);
+    const em = wrap.querySelector('[data-share-email]');
+    em.href = 'mailto:?subject=' + encodeURIComponent(SHARE_TITLE) + '&body=' + msg;
+    wrap.addEventListener('click', function (e) {
+      if (e.target.closest('[data-share-close]')) closeFallback();
+    });
+    wrap.querySelector('[data-share-copy]').addEventListener('click', async function () {
+      await copyLink();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeFallback();
+    });
+    return wrap;
+  }
+
+  function openFallback() {
+    const wrap = ensureFallback();
+    wrap.classList.add('open');
+    const input = wrap.querySelector('.share-url-input');
+    if (input) { input.focus({ preventScroll: true }); input.select(); }
+  }
+  function closeFallback() {
+    const wrap = document.querySelector('.share-fallback');
+    if (wrap) wrap.classList.remove('open');
+  }
+
+  async function shareLoopz(e) {
+    if (e) e.preventDefault();
+    const shareData = { title: SHARE_TITLE, text: SHARE_TEXT, url: SHARE_URL };
+    if (navigator.share) {
+      try {
+        await navigator.share(shareData);
+        return;
+      } catch (err) {
+        // User cancelled or share failed; fall back to copy/modal when appropriate.
+        if (err && err.name === 'AbortError') return;
+        openFallback();
+        return;
+      }
+    }
+    openFallback();
+  }
+
+  document.addEventListener('click', function (e) {
+    const btn = e.target.closest('[data-share-loopz]');
+    if (btn) shareLoopz(e);
+  });
+
+  // expose for inline use if needed
+  window.LOOPZ_share = shareLoopz;
+})();
