@@ -329,3 +329,27 @@ h3 { font-size: 1.25rem; font-weight: 700; letter-spacing: -.02em; }
   .reviews-list { grid-template-columns: 1fr; }
   .reviews-score-num { font-size: 2.8rem; }
 }
+
+/* Platform support grid */
+.platform-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.platform-tile { background: linear-gradient(180deg, rgba(25,24,40,.72), rgba(18,17,30,.72)); border: 1px solid var(--stroke); border-radius: 16px; padding: 1rem 1rem 1.05rem; transition: transform var(--transition), border-color var(--transition); min-width: 0; }
+.platform-tile:hover { transform: translateY(-2px); border-color: rgba(155,92,255,.28); }
+.platform-top { display: flex; align-items: center; gap: .75rem; margin-bottom: .7rem; }
+.platform-icon { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; background: rgba(155,92,255,.12); border: 1px solid rgba(155,92,255,.18); color: #d8c8ff; flex: 0 0 auto; }
+.platform-icon svg { width: 20px; height: 20px; display: block; }
+.platform-name { font-size: 1rem; font-weight: 700; line-height: 1.2; margin: 0; }
+.platform-kind { display: block; font-size: .72rem; color: var(--ink-soft); margin-top: .15rem; }
+.platform-tile p { margin: .45rem 0 0; color: var(--ink-soft); font-size: .86rem; line-height: 1.55; }
+.platform-meta { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .75rem; }
+.pill { display: inline-flex; align-items: center; padding: .18rem .5rem; border-radius: 999px; font-size: .64rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; border: 1px solid transparent; }
+.pill.ok { color: #7ce3b2; background: rgba(124,227,178,.1); border-color: rgba(124,227,178,.2); }
+.pill.partial { color: #f0c36a; background: rgba(240,195,106,.1); border-color: rgba(240,195,106,.2); }
+.pill.warn { color: #ffb4a8; background: rgba(255,140,120,.1); border-color: rgba(255,140,120,.2); }
+.pill.neutral { color: var(--ink-soft); background: rgba(160,154,184,.1); border-color: rgba(160,154,184,.18); }
+.platform-note { margin-top: 1rem; font-size: .92rem; color: var(--ink-soft); }
+.platform-group { margin-top: 1.75rem; }
+.platform-group h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+.platform-group > p { margin: 0 0 1rem; color: var(--ink-soft); font-size: .94rem; }
+@media (max-width: 1100px) { .platform-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .platform-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .platform-grid { grid-template-columns: 1fr; } }
